@@ -18,7 +18,5 @@ const ehPalindromo = (texto) => {
 };
 
 
-module.exports = {
-    ehPalindromo,
-};
+export { ehPalindromo };
 

@@ -40,14 +40,15 @@ Um programa de linha de comando (CLI) simples e eficiente para verificar se uma 
 4.  Digite uma palavra ou frase quando solicitado e pressione Enter. Para encerrar, digite `sair`.
 
 ## Estrutura do Projeto
-js_palindromo_checker/
+palindromo/
 ├── src/
-│ ├── services/
-│ │ └── palindromoService.js # Lógica principal de verificação.
-│ └── cli.js # Interface de linha de comando.
-├── .gitignore # Arquivos a serem ignorados pelo Git.
-├── package.json # Configuração do projeto Node.js.
-└── README.md # Este arquivo.
+│   ├── services/
+│   │   └── palindromoService.js # (Nosso serviço de lógica, sem mudanças)
+│   └── app.js                   # (O JS que vai controlar o index.html)
+├── index.html                    # (Nossa nova interface visual)
+├── .gitignore
+├── package.json
+└── README.md
 
 
 
