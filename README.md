@@ -44,7 +44,8 @@ palindromo/
 ├── src/
 │   ├── services/
 │   │   └── palindromoService.js # (Nosso serviço de lógica, sem mudanças)
-│   └── app.js                   # (O JS que vai controlar o index.html)
+│   └── app.js                    # (O JS que vai controlar o index.html)
+|   └── cli.js           
 ├── index.html                    # (Nossa nova interface visual)
 ├── .gitignore
 ├── package.json
